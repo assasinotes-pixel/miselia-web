@@ -276,3 +276,8 @@ a:hover { text-decoration-thickness: 2px; }
   from { stroke-dashoffset: 1; }
   to { stroke-dashoffset: 0; }
 }
+
+.badge-toko { display: inline-flex; align-items: center; gap: .6rem; padding: .5rem 1rem .5rem .75rem; background: #000; color: #fff; border: 1px solid #a6a6a6; border-radius: .5rem; text-decoration: none; font-weight: 600; font-size: 1.05rem; line-height: 1.15; }
+.badge-toko small { display: block; font-size: .65rem; font-weight: 400; letter-spacing: .02em; }
+.badge-toko:hover, .badge-toko:focus-visible { background: #1f1f1f; }
+.ikon-toko { width: 2rem; height: 2rem; flex: none; }
