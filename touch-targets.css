@@ -1,0 +1,22 @@
+/* Mobile hit-area corrections: preserve text styling and layout rhythm. */
+@media (max-width: 760px) {
+  header > a:first-child { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; }
+  nav a { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+  #mix { min-width: 44px; min-height: 44px; padding-inline: 8px; justify-content: center; }
+  .controls button { width: 44px; height: 44px; }
+  .info .detail-link, #stage .info a, .directory a, .detail-link, main a { min-height: 44px; display: inline-flex; align-items: center; }
+  footer a { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; }
+  .actions a { min-height: 44px; display: inline-flex; align-items: center; }
+  .screen #plus { width: 44px; height: 44px; }
+  #privasi a, details summary, details a { min-height: 44px; display: inline-flex; align-items: center; }
+  .bar a { min-height: 44px; display: inline-flex; align-items: center; }
+  .bar button { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+}
+@media (max-width: 700px) {
+  body.page header > a:first-child { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; }
+  body.page nav a { min-width: 44px; justify-content: center; }
+  body.page footer a { min-height: 44px; display: inline-flex; align-items: center; }
+}
+@media (max-width: 760px) {
+  body > p > a { min-height: 44px; display: inline-flex; align-items: center; }
+}
